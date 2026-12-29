@@ -3,6 +3,7 @@
 A training project analyzing advertising performance in Facebook Ads and Google Ads.
 
 **[View the dashboard on Tableau Public](https://public.tableau.com/views/MarketingPerformanceDashboard_17979822327730/Dashboard1)**
+**[view videopresentation] (https://www.loom.com/share/7c5ab6d35d724ce8acad5d61d989b7ce)
 
 ## Goal
 To understand what advertising results cost, which campaigns are more efficient, and whether leads grow along with spend.
